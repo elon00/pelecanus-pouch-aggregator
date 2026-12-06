@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms pelecanus_pouch_aggregator_reentrancy_blocked
+#print axioms pelecanus_pouch_aggregator_underpaid_rejected
+#print axioms pelecanus_pouch_aggregator_zero_owner_rejected
+#print axioms pelecanus_pouch_aggregator_mint_preserves_cap
+#print axioms pelecanus_pouch_aggregator_mint_conserves_supply_diff
+end LeanVerify
